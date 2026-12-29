@@ -12,13 +12,13 @@ logs/
 installer/dist/
 *.exe
 
-# Runtime config & model assets (NEVER commit third-party models or private configs)
-config/
-models/
-blobs/
-manifest.json
-selections.json
-consent.json
+# Runtime config & model assets at repo root (NEVER commit third-party models or private configs)
+/config/
+/models/
+/blobs/
+/manifest.json
+/selections.json
+/consent.json
 
 # IDE & OS
 .idea/
