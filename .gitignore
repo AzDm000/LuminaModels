@@ -1,0 +1,28 @@
+# Gradle / Java
+.gradle/
+build/
+run/
+logs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.log
+.loom-cache/
+
+# Windows Native Installer build output
+installer/dist/
+*.exe
+
+# Runtime config & model assets (NEVER commit third-party models or private configs)
+config/
+models/
+blobs/
+manifest.json
+selections.json
+consent.json
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

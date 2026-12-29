@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "lumina_models",
+  "version": "${version}",
+  "name": "Lumina Models",
+  "description": "Server-managed Figura model selection, LuckPerms gating, smart client onboarding, and Aliyun CDN distribution.",
+  "authors": ["Lumina"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.lumina.models.LuminaModelsMod"
+    ],
+    "client": [
+      "com.lumina.models.client.LuminaModelsClient"
+    ]
+  },
+  "mixins": [
+    "lumina_models.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
